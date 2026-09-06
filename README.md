@@ -1,23 +1,23 @@
 # choose-model
 
-Skill de Codex para seleccionar el modelo y nivel de razonamiento menos costosos que puedan completar una tarea de forma fiable.
+Codex skill for selecting the least costly model and reasoning effort that can complete a task reliably.
 
-El catálogo distingue entre descubrimiento, planificación, implementación, verificación y revisiones de alto riesgo. También conserva la fecha y las fuentes de cada revisión para evitar recomendaciones basadas en modelos desactualizados.
+The catalog distinguishes between discovery, planning, implementation, verification, and high-risk review. It also records the date and sources for each review to avoid recommendations based on outdated models.
 
-## Instalación
+## Installation
 
-Copia la carpeta `choose-model` al directorio de skills de Codex:
+Copy the `choose-model` folder into the Codex skills directory:
 
 ```text
 ~/.codex/skills/choose-model
 ```
 
-Después puede invocarse con `$choose-model` o seleccionarse automáticamente cuando se necesite elegir un modelo.
+It can then be invoked with `$choose-model` or selected automatically when a model choice is needed.
 
-## Mantenimiento
+## Maintenance
 
-La disponibilidad de la cuenta se comprueba contra el selector actual de Codex. Las capacidades se verifican únicamente con documentación oficial de OpenAI. El catálogo se revisa mensualmente o cuando un modelo recomendado deja de estar disponible.
+Account availability is checked against the current Codex model picker. Capabilities are verified only with official OpenAI documentation. The catalog is reviewed monthly or whenever a recommended model becomes unavailable.
 
-## Licencia
+## License
 
 MIT
