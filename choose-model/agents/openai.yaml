@@ -1,0 +1,4 @@
+interface:
+  display_name: "Choose Model"
+  short_description: "Select the least costly capable Codex model"
+  default_prompt: "Use $choose-model to select the most economical capable model for this task."
