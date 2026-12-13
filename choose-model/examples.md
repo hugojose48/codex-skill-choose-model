@@ -1,9 +1,9 @@
 # Mode examples
 
-- `$choose-model Create a chart from this prepared series` → Auto · Economy · direct · current model unknown · low effort recommended · simple plotting · cost unverified. After checking the axes and data, report direct execution and observed metadata.
+- `$choose-model Create a chart from this prepared series` → Auto · Economy · direct · current model unknown · low effort recommended · simple plotting · cost unverified. Check the axes and data. Include observed metadata in verbose mode.
 - `$choose-model recommend Plan a migration` → Recommend · Critical · advice only · high effort if supported. Do not start planning.
 - `$choose-model delegate Analyze these logs` → If live delegation is unavailable, report blocked. Never invent a worker ID.
-- `$choose-model auto Diagnose this multi-service failure. You may delegate.` → Prefer a verified stronger worker if the expected diagnostic gain outweighs the handoff. Check its diagnosis against the logs.
+- `$choose-model auto Diagnose this multi-service failure.` → With applicable standing consent prefer a verified stronger worker if the expected diagnostic gain outweighs the handoff. Check its diagnosis against the logs.
 
 ## Worked decisions
 
@@ -28,3 +28,8 @@ Assume a model choice is requested except in the last example.
 - No live access or relevant snapshot. Give the tier alone.
 - The picker explicitly returns zero models. Report the block even when the catalog lists candidates.
 - A model is listed without the required visual capabilities documented. Keep selection pending until support is confirmed.
+
+
+- $choose-model What is 15% of 350? → Economy, direct when capable, 52.5.
+- Retrieve closing prices and calculate moving averages → Economy. Interpret trends → Standard. Simulate complex portfolios → Advanced. Recommend a personal allocation or place a trade → Critical with separate safeguards.
+- Define privacy → Economy. Disclose private records → Critical.

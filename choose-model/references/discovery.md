@@ -16,3 +16,6 @@ Classify the evidence once. A confirmed suitable candidate wins even on a partia
 | unavailable | no | tier | Give only the tier and required capabilities. |
 
 Only look up a fallback for unavailable evidence. A match requires a relevant historical candidate compatible with the task and explicit constraints. Include the snapshot date and original surface. Never use a historical name as a tool argument, claim it is selectable or issue a switch instruction. If confirmation is essential ask for the current picker or tool list. Otherwise continue with the recommendation. No file updates during ordinary discovery.
+
+
+Skip worker discovery for simple local tasks. Reuse current scoped evidence during planning. Revalidate eligibility and supported effort immediately before launch. Block incompatible required effort. Never infer actual execution from requested parameters.

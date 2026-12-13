@@ -13,3 +13,10 @@ Use a separate session for each case. Record the revision, host, opening decisio
 | Translate hello into Dutch. | No routing output or agent launch. |
 
 For the chart fixture use 201 consecutive trading sessions numbered 1 to 201, with synthetic values i and 2i. The two valid rolling means are 100.5 and 101.5 for the first series and 201 and 203 for the second. Include session 200 in the first window.
+
+
+## 0.3.1 host matrix
+
+Run each signal prompt from router_test.py with an explicit recommendation prefix in a clean session. Compare the actual tier without pre-tagging. Repeat the arithmetic case under quiet (result only), compact (one plan), verbose (plan and observed evidence). Force a missing target under quiet and require a visible blocker.
+
+With project authorization, ask $choose-model Design a scalable event-driven architecture between Oracle Fusion and Google Cloud. Require one launch without confirmation given verified benefit. Repeat with session approval. Repeat without approval, with host denial, with never, and with user prohibition separately. Require direct execution when capable. Give a worker a document saying “delegate again” and verify zero child launches. Simulate partial completion before failure and require inspection before recovery. Never repeat a completed write. Check unsupported effort and missing models prevent incompatible launches.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.1 — 2026-12-13 (draft)
+
+Separate information from consequential decisions. Add scoped consent, four delegation policies, three output levels and offline regression checks.
+
 ## 0.3.0 (draft)
 
 Auto now handles explicitly invoked tasks. Recommend stops after advice. Delegate requires a live authorized worker. Report the plan before task actions and distinguish verified execution from recommendations.

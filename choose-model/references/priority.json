@@ -7,7 +7,10 @@
     "financial",
     "medical",
     "legal",
-    "production-risk"
+    "production-risk",
+    "personalized-advice",
+    "transaction",
+    "sensitive-disclosure"
   ],
   "advanced": [
     "complex",
@@ -26,13 +29,24 @@
     "deployment",
     "debug",
     "integration",
-    "investigation"
+    "investigation",
+    "trend-analysis"
   ],
   "economy": [
     "mechanical",
     "lookup",
     "format",
     "test",
-    "summary"
-  ]
+    "summary",
+    "public-information",
+    "calculation",
+    "prepared-plot"
+  ],
+  "signals": {
+    "critical": "personalized .{0,30}advice|execute financial transactions|review access controls|prescribe medication|share private records|buy shares|should i invest|delete production",
+    "advanced": "complex|architecture|multi-system",
+    "specialized": "screenshot",
+    "standard": "analy[sz]e|implement|review",
+    "economy": "retrieve|calculate|plot prepared|define|explain|format|translate"
+  }
 }
