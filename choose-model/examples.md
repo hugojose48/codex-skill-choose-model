@@ -1,4 +1,11 @@
-# Worked decisions
+# Mode examples
+
+- `$choose-model Create a chart from this prepared series` → Auto · Economy · direct · current model unknown · low effort recommended · simple plotting · cost unverified. After checking the axes and data, report direct execution and observed metadata.
+- `$choose-model recommend Plan a migration` → Recommend · Critical · advice only · high effort if supported. Do not start planning.
+- `$choose-model delegate Analyze these logs` → If live delegation is unavailable, report blocked. Never invent a worker ID.
+- `$choose-model auto Diagnose this multi-service failure. You may delegate.` → Prefer a verified stronger worker if the expected diagnostic gain outweighs the handoff. Check its diagnosis against the logs.
+
+## Worked decisions
 
 Assume a model choice is requested except in the last example.
 

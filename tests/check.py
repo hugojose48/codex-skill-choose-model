@@ -46,3 +46,31 @@ for state, fallback, expected in checks:
     if decisions != [expected]:
         raise SystemExit(f"{state}/{fallback}: expected {expected}, got {decisions}")
 print(f"{len(checks)} discovery policy cases passed")
+
+# Exhaust all boolean combinations against the actual first-match policy.
+from itertools import product
+
+table = (root / "choose-model/references/execution.md").read_text(encoding="utf-8")
+rules = [[s.strip() for s in line.strip("|").split("|")]
+         for line in table.splitlines() if line.startswith("| ")][2:]
+count = 0
+for mode in ("recommend", "delegate", "auto"):
+    for allowed, live, direct, benefit in product(("yes", "no"), repeat=4):
+        inputs = [mode, allowed, live, direct, benefit]
+        actual = next((row[-1] for row in rules if len(row) == 6 and
+                       all(a in ("*", b) for a, b in zip(row[:-1], inputs))), None)
+        eligible = allowed == live == "yes"
+        expected = "blocked"
+        if mode == "recommend":
+            expected = "advice"
+        elif mode == "delegate":
+            if eligible:
+                expected = "worker"
+        elif eligible and (benefit == "yes" or direct == "no"):
+            expected = "worker"
+        elif direct == "yes":
+            expected = "direct"
+        if actual != expected:
+            raise SystemExit(f"{inputs}: expected {expected}, got {actual}")
+        count += 1
+print(f"{count} execution policy combinations passed")

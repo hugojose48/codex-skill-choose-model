@@ -1,4 +1,4 @@
 interface:
   display_name: "Choose Model"
-  short_description: "Select the least costly capable Codex model"
-  default_prompt: "Use $choose-model to select the most economical capable model for this task."
+  short_description: "Route tasks with Auto, Recommend or Delegate"
+  default_prompt: "Use $choose-model in Auto mode to route this task and report the execution path."

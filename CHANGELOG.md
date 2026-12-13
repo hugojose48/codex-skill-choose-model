@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0 (draft)
+
+Auto now handles explicitly invoked tasks. Recommend stops after advice. Delegate requires a live authorized worker. Report the plan before task actions and distinguish verified execution from recommendations.
+
 ## 0.2.0 — 2026-12-13 (draft)
 
 Use current Codex metadata first. Distinguish unavailable, partial and empty responses. Label historical recommendations unverified and support tier-only decisions without a catalog.
