@@ -1,6 +1,6 @@
 # Choose Model for Codex
 
-Draft 0.3.1. Start the chat with a lightweight model that can assess risk and validate results. The skill cannot change the running coordinator.
+Draft 0.3.2. Every delegation reports the requested or inherited worker model before launch and its verification status in the final response. Start the chat with a lightweight model that can assess risk and validate results. The skill cannot change the running coordinator.
 
 | Invocation | Behavior |
 | --- | --- |

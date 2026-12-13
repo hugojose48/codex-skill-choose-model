@@ -1,5 +1,14 @@
 # Mode examples
 
+Illustrative worker messages (use actual launch parameters and evidence):
+
+- Delegate | Advanced | Worker requested gpt-6.3-astra | Medium requested
+- Completed | Worker requested gpt-6.3-astra | Execution model unverified
+- Auto | Advanced | Worker inherits gpt-6.1-terra
+- Completed | Worker inherited gpt-6.1-terra | Host confirmed gpt-6.1-terra
+- Completed | Worker inherited (ID unknown) | Execution model unverified
+
+
 - `$choose-model Create a chart from this prepared series` → Auto · Economy · direct · current model unknown · low effort recommended · simple plotting · cost unverified. Check the axes and data. Include observed metadata in verbose mode.
 - `$choose-model recommend Plan a migration` → Recommend · Critical · advice only · high effort if supported. Do not start planning.
 - `$choose-model delegate Analyze these logs` → If live delegation is unavailable, report blocked. Never invent a worker ID.

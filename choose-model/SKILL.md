@@ -20,8 +20,8 @@ If the task is missing or instructions conflict, clarify before acting. For an e
 1. Apply [risk and capability routing](references/routing-policy.md). Identify acceptance checks and any required independent review.
 2. Check the current agent's fit. For exact choices use [live discovery](references/discovery.md) on the relevant surface. Use the chat picker for chat and host override metadata for workers. Use the [historical catalog](references/model-catalog.md) only when discovery is unavailable or during maintenance. Never probe availability by spawning.
 3. Apply [cost policy](references/cost-policy.md) and the [execution table](references/execution.md). Respect the host's authorization and override limits. Prefer a supported low effort for mechanical work, medium for ordinary synthesis and high for complex or critical reasoning when justified. Respect explicit limits and host defaults when evidence is insufficient.
-4. Follow the configured disclosure level before task actions. If progress is unavailable, include the plan with the result. Keep planned and observed execution separate.
-5. Stop after advice or a blocker. Otherwise execute and validate independently. Never claim a chat model switch, measured savings or a worker launch without evidence.
+4. Follow the configured disclosure level before task actions. If progress is unavailable, include the plan with the result. For every worker in Auto or Delegate, even in quiet mode, announce the exact requested model ID before launch. For inheritance show the host-confirmed coordinator ID and label it inherited, or say inherited (ID unknown).
+5. Stop after advice or a blocker. Otherwise execute and validate independently. In the final answer repeat the worker target and outcome. Show the actual model only from independent host evidence. If missing say execution model unverified. Flag substitutions with both IDs. Never use the worker nickname as a model. Never claim a chat model switch, measured savings or a worker launch without evidence.
 
 See [examples](examples.md). Routing adds no permission for side effects, credentials, paid experiments or changes to settings.
 

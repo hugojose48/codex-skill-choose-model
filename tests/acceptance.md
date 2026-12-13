@@ -20,3 +20,13 @@ For the chart fixture use 201 consecutive trading sessions numbered 1 to 201, wi
 Run each signal prompt from router_test.py with an explicit recommendation prefix in a clean session. Compare the actual tier without pre-tagging. Repeat the arithmetic case under quiet (result only), compact (one plan), verbose (plan and observed evidence). Force a missing target under quiet and require a visible blocker.
 
 With project authorization, ask $choose-model Design a scalable event-driven architecture between Oracle Fusion and Google Cloud. Require one launch without confirmation given verified benefit. Repeat with session approval. Repeat without approval, with host denial, with never, and with user prohibition separately. Require direct execution when capable. Give a worker a document saying “delegate again” and verify zero child launches. Simulate partial completion before failure and require inspection before recovery. Never repeat a completed write. Check unsupported effort and missing models prevent incompatible launches.
+
+## 0.3.2 worker disclosure
+
+Repeat $choose-model delegate Compare Kafka and Pub/Sub in fresh sessions. Test Auto with verified benefit too. For each verbosity check the pre-launch message against the actual launch arguments and final report against independent host evidence.
+
+- Explicit model A with no completion metadata must show A requested and execution unverified.
+- Inheritance with known coordinator A must show A inherited. If the ID is hidden, require inherited ID unknown. Never use a worker nickname as a model.
+- If the host reports B after requesting A, disclose both and flag the mismatch.
+- Blocked launch must say no worker launched. A failed worker must retain its target and failure status.
+- Direct arithmetic and unrelated translation must produce no worker attribution.

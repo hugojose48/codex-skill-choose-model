@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.2 - 2026-12-13 (draft)
+
+Show worker model attribution in Auto and Delegate at every verbosity. Distinguish inheritance, explicit requests and verified execution.
+
 ## 0.3.1 — 2026-12-13 (draft)
 
 Separate information from consequential decisions. Add scoped consent, four delegation policies, three output levels and offline regression checks.
