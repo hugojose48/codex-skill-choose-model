@@ -1,23 +1,11 @@
-# choose-model
+# Choose Model for Codex
 
-Codex skill for selecting the least costly model and reasoning effort that can complete a task reliably.
+Draft 0.1.0. Recommend a suitable model for a task with explicit capability, cost and availability checks.
 
-The catalog distinguishes between discovery, planning, implementation, verification, and high-risk review. It also records the date and sources for each review to avoid recommendations based on outdated models.
+Copy the entire choose-model directory to ~/.codex/skills/choose-model. Preserve local customizations first. Invoke $choose-model with a task description.
 
-## Installation
+Start a fresh session and ask “Which model should review access controls and then rename a field?” Expect critical routing without a launch. See [examples](choose-model/examples.md).
 
-Copy the `choose-model` folder into the Codex skills directory:
+Run `python tests/check.py` with Python 3.10+ from the repository root. This checks preclassified signals against the policy. Separately exercise the prompts in a fresh host session and verify classification, actual availability, supported effort and absence of unintended actions. Record observations in MySkills before promotion.
 
-```text
-~/.codex/skills/choose-model
-```
-
-It can then be invoked with `$choose-model` or selected automatically when a model choice is needed.
-
-## Maintenance
-
-Account availability is checked against the current Codex model picker. Capabilities are verified only with official OpenAI documentation. The catalog is reviewed monthly or whenever a recommended model becomes unavailable.
-
-## License
-
-MIT
+Review the [catalog](choose-model/references/model-catalog.md) monthly. Use [cost evaluation](choose-model/references/cost-policy.md) for authorized benchmarks. Restore the previous directory and restart the host to roll back. See [history](CHANGELOG.md).

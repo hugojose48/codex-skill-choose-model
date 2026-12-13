@@ -1,39 +1,18 @@
 ---
 name: choose-model
-description: Select the least costly currently available Codex model and reasoning effort that can reliably handle a task or task phase. Use when choosing a model, planning model-specific work, creating an authorized task or delegation, or reviewing the model catalog; do not interrupt an active task solely to switch models.
+description: Recommend a Codex model and effort for a task, compare routing costs, or review the Codex model catalog. Use for explicit selection requests or when an authorized workflow requires a model decision. Skip unrelated tasks.
 ---
 
-# Choose Model
+# Choose Model for Codex
 
-Optimize for total successful work, including retries and review, rather than the lowest price or smallest model on a single turn.
+1. Identify the task, target surface (chat or authorized delegation), required tools and user constraints. Skip ordinary work without a routing decision.
+2. Apply [routing policy](references/routing-policy.md) across the whole request. Risk takes precedence over routine edits.
+3. Read the [model catalog](references/model-catalog.md). Intersect candidates with current surface availability, allowed overrides, supported effort, required capabilities and user limits. Never infer availability across surfaces. If the picker is inaccessible, recommend a tier and request a current list only if an exact choice is required.
+4. Apply [cost policy](references/cost-policy.md). If the preferred model is missing, choose a verified equivalent only when allowed. Never silently replace an explicitly requested model. If none qualify, report the unmet requirement. Use only supported effort levels.
+5. Give one short decision with tier, verified model or pending availability, effort if applicable, reason, cost confidence and next action. Repeat only when the decision changes. See [examples](examples.md).
 
-## Select
+Selection alone never authorizes launching agents, changing settings, writing files, spending money or switching the current model. Respect host restrictions. Continue authorized work on the current model when suitable. Do not restart completed work.
 
-1. Identify the phase: discovery, planning, implementation, verification, or high-risk review.
-2. Estimate complexity, ambiguity, tool use, context size, reversibility, and cost of failure.
-3. Read [references/model-catalog.md](references/model-catalog.md) when an exact model recommendation or override is needed.
-4. Choose the least costly available model whose documented role covers the phase.
-5. Start with the catalog's default effort. Raise effort only for a concrete reason; prefer clearer scope and acceptance criteria before increasing it.
+## Maintenance
 
-Prefer one capable model for a cohesive task. Split phases across models only when separate tasks or delegated work are already authorized and the expected savings exceed the duplicated context and coordination cost.
-
-## Escalate
-
-Escalate one tier when any of these apply:
-
-- The cheaper model failed once for a reasoning-related cause after receiving adequate context.
-- The task crosses several subsystems, has unclear requirements, or requires difficult diagnosis.
-- A wrong result could create security, privacy, financial, medical, legal, migration, or destructive-change risk.
-- Independent review needs stronger reasoning than routine command execution.
-
-Do not escalate merely because a task is long. Long, well-specified mechanical work can remain on an economical model.
-
-## Respect execution boundaries
-
-Model selection does not authorize creating a new task, spawning a subagent, changing external state, or switching the current task's model. Recommend the model in the current task unless the user has already authorized the mechanism needed to apply the choice. Never restart completed work just to use a different model.
-
-## Keep the catalog current
-
-Treat the user's current Codex model picker or current host model metadata as authoritative for account availability. Treat official OpenAI documentation as authoritative for published capabilities. API pricing is only a relative signal and may not match subscription usage limits.
-
-Refresh the catalog when the user asks, when its `last_reviewed` date is more than 30 days old, when a selected model is unavailable, or during an authorized periodic maintenance run. Follow the update procedure in the catalog. Do not browse on every ordinary invocation while the catalog is fresh.
+Review on request, after 30 days, or when availability changes. Confirm the host list, vendor documentation and account terms separately. If evidence is missing, mark it unknown. Report additions, removals and uncertainty. Only update files during authorized maintenance. Record scope, sources and review date, run regression checks and verify discovery before release.
